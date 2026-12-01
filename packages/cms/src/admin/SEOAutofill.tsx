@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from 'react'
 import { useDocumentInfo, useField, useFormFields } from '@payloadcms/ui'
-import { reduceFieldsToValues } from 'payload/shared'
+import { getDataFromFormState } from 'payload/shared'
 
 import { fillSEO, seoObject } from '../conventions/seoDefaults'
 
@@ -19,7 +19,7 @@ export function SEOAutofill({ siteName }: { siteName?: string }) {
 
 function AutomaticValues({ siteName }: { siteName: string }) {
   const { initialData } = useDocumentInfo()
-  const json = useFormFields(([fields]) => JSON.stringify(reduceFieldsToValues(fields, true)))
+  const json = useFormFields(([fields]) => JSON.stringify(getDataFromFormState(fields, true)))
   const previous = useRef<Record<string, unknown> | undefined>(initialData)
   const title = useField<string>({ path: 'meta.title' })
   const description = useField<string>({ path: 'meta.description' })

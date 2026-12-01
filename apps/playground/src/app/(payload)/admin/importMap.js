@@ -72,6 +72,7 @@ import { HelpView as HelpView_3c4e1d732ae6727d2b5b078221a842c9 } from '@sitekick
 import { InboxView as InboxView_3c4e1d732ae6727d2b5b078221a842c9 } from '@sitekick/cms/admin'
 import { UsageView as UsageView_3c4e1d732ae6727d2b5b078221a842c9 } from '@sitekick/cms/admin'
 import { Dashboard as Dashboard_3c4e1d732ae6727d2b5b078221a842c9 } from '@sitekick/cms/admin'
+import { MCPAuthorizeView as MCPAuthorizeView_a5859e694d23fd11a46e2dcf78fce1a2 } from '@payloadcms/plugin-mcp/rsc'
 import { WelcomeWidget as WelcomeWidget_ab83ff7e88da8d3530831f296ec4756a } from '@payloadcms/ui/rsc'
 import { CollectionCards as CollectionCards_ab83ff7e88da8d3530831f296ec4756a } from '@payloadcms/ui/rsc'
 import { CollectionQueryWidget as CollectionQueryWidget_ab83ff7e88da8d3530831f296ec4756a } from '@payloadcms/ui/rsc'
@@ -160,6 +161,7 @@ export const importMap = {
   "@sitekick/cms/admin#InboxView": InboxView_3c4e1d732ae6727d2b5b078221a842c9,
   "@sitekick/cms/admin#UsageView": UsageView_3c4e1d732ae6727d2b5b078221a842c9,
   "@sitekick/cms/admin#Dashboard": Dashboard_3c4e1d732ae6727d2b5b078221a842c9,
+  "@payloadcms/plugin-mcp/rsc#MCPAuthorizeView": MCPAuthorizeView_a5859e694d23fd11a46e2dcf78fce1a2,
   "@payloadcms/ui/rsc#WelcomeWidget": WelcomeWidget_ab83ff7e88da8d3530831f296ec4756a,
   "@payloadcms/ui/rsc#CollectionCards": CollectionCards_ab83ff7e88da8d3530831f296ec4756a,
   "@payloadcms/ui/rsc#CollectionQueryWidget": CollectionQueryWidget_ab83ff7e88da8d3530831f296ec4756a,

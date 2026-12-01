@@ -28,7 +28,7 @@
     "guides": "bun scripts/build-guides.ts"
   },
   "peerDependencies": {
-    "payload": "4.0.0-beta.6",
+    "payload": "4.0.0-beta.12",
     "@vercel/functions": ">=3",
     "workflow": ">=5",
     "eve": ">=1.0.0-rc.2"
