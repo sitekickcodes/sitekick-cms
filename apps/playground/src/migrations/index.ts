@@ -6,6 +6,7 @@ import * as migration_20261105_230557_events_module from './20261105_230557_even
 import * as migration_20261106_171138_forms from './20261106_171138_forms';
 import * as migration_20261109_212425_redirects from './20261109_212425_redirects';
 import * as migration_20261109_220044_translate_proposals from './20261109_220044_translate_proposals';
+import * as migration_20261201_182309_beta12 from './20261201_182309_beta12';
 
 export const migrations = [
   {
@@ -46,6 +47,11 @@ export const migrations = [
   {
     up: migration_20261109_220044_translate_proposals.up,
     down: migration_20261109_220044_translate_proposals.down,
-    name: '20261109_220044_translate_proposals'
+    name: '20261109_220044_translate_proposals',
+  },
+  {
+    up: migration_20261201_182309_beta12.up,
+    down: migration_20261201_182309_beta12.down,
+    name: '20261201_182309_beta12'
   },
 ];
